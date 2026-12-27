@@ -27,5 +27,6 @@ No environment keys are required for this example.
 ## Verify changes
 
 ~~~sh
-git ls-files -z '*.ts' | xargs -0 -n1 node --check
+npm install --no-save --no-package-lock --ignore-scripts typescript@5.9.3 @types/node@24
+git ls-files -z '*.ts' | xargs -0 -n 1 ./node_modules/.bin/tsc --noEmit --skipLibCheck --target es2022 --types node
 ~~~

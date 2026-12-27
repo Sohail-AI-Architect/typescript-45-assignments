@@ -16,4 +16,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: git ls-files -z '*.ts' | xargs -0 -n1 node --check
+      - run: npm install --no-save --no-package-lock --ignore-scripts typescript@5.9.3 @types/node@24
+      - run: git ls-files -z '*.ts' | xargs -0 -n 1 ./node_modules/.bin/tsc --noEmit --skipLibCheck --target es2022 --types node
