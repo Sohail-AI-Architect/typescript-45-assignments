@@ -1,39 +1,31 @@
-# TypeScript 45 Assignments
+# 45 TypeScript exercises
 
-This repository contains **45 assignments** designed to help practice and improve **TypeScript** and **Node.js** skills.  
-Each assignment covers important concepts, starting from the basics and gradually moving towards advanced topics.
+Practice TypeScript fundamentals in short, independent exercises.
 
-## 📌 Topics Covered
-- TypeScript Basics  
-- Functions & Arrays  
-- Objects & Interfaces  
-- Classes & Inheritance  
-- Generics  
-- Modules & Namespaces  
-- Asynchronous Programming  
-- Node.js with TypeScript  
+[![CI](https://github.com/Sohail-AI-Architect/typescript-45-assignments/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/typescript-45-assignments/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square)
 
-## 🚀 How to Use
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/typescript-45-assignments.git
+[Check runs](https://github.com/Sohail-AI-Architect/typescript-45-assignments/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/typescript-45-assignments/issues)
 
-Navigate into the folder:
+## How it works
 
+Each exercise lives in its own folder. Start with one file, predict its output and run it in isolation.
+
+## Run locally
+
+Use Node.js 24 and npm.
+
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/typescript-45-assignments.git
 cd typescript-45-assignments
+git ls-files '*.ts'
+~~~
 
+Select a file from the list and run it with `npx tsx` followed by its quoted path. There is no root package.
 
-Install dependencies (if any):
+No environment keys are required for this example.
 
-npm install
+## Verify changes
 
-
-Run TypeScript files:
-
-npx ts-node assignment1.ts
-
-🎯 Goal
-
-The goal of these assignments is to build a strong foundation in TypeScript and get comfortable using it with Node.js.
-
-✨ Happy Coding!
+~~~sh
+git ls-files -z '*.ts' | xargs -0 -n1 node --check
+~~~
